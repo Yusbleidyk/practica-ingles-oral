@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+certs/
+whisper-small-model/
+ffmpeg-9.1-full_build/
+*.log

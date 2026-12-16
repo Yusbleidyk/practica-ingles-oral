@@ -1,0 +1,90 @@
+// ---------- Frases y expresiones comunes de nivel B1 ----------
+// Esto NO es gramatica nueva: son las frases "de pegamento" que un hablante
+// B1 usa todo el tiempo para dar opinion, estar de acuerdo, sugerir,
+// comparar, aconsejar, etc. Son clave para sonar fluido en el oral test.
+const FUNCIONES_B1 = [
+  { categoria: "Dar tu opinion", frases: [
+    { en: "In my opinion, remote work is more productive.", es: "En mi opinion, el trabajo remoto es mas productivo." },
+    { en: "I think public transportation should be free.", es: "Creo que el transporte publico deberia ser gratis." },
+    { en: "As far as I'm concerned, health is more important than money.", es: "En lo que a mi respecta, la salud es mas importante que el dinero." },
+    { en: "From my point of view, social media causes more harm than good.", es: "Desde mi punto de vista, las redes sociales causan mas dano que bien." },
+    { en: "Personally, I believe exercise improves your mood.", es: "Personalmente, creo que el ejercicio mejora el animo." },
+  ]},
+  { categoria: "Estar de acuerdo", frases: [
+    { en: "I totally agree with you.", es: "Estoy totalmente de acuerdo contigo." },
+    { en: "That's a good point.", es: "Es un buen punto." },
+    { en: "Exactly, that's what I think too.", es: "Exacto, eso es lo que pienso tambien." },
+    { en: "You're absolutely right.", es: "Tienes toda la razon." },
+    { en: "I couldn't agree more.", es: "No podria estar mas de acuerdo." },
+  ]},
+  { categoria: "Estar en desacuerdo", frases: [
+    { en: "I don't think so.", es: "No lo creo." },
+    { en: "I'm not sure I agree with that.", es: "No estoy seguro de estar de acuerdo con eso." },
+    { en: "I see your point, but I think differently.", es: "Entiendo tu punto, pero pienso diferente." },
+    { en: "I'm afraid I disagree.", es: "Me temo que no estoy de acuerdo." },
+    { en: "That's not quite how I see it.", es: "No es asi exactamente como yo lo veo." },
+  ]},
+  { categoria: "Hacer sugerencias", frases: [
+    { en: "Why don't we go for a walk?", es: "Por que no salimos a caminar?" },
+    { en: "How about trying a new restaurant?", es: "Que tal si probamos un restaurante nuevo?" },
+    { en: "We could ask for help.", es: "Podriamos pedir ayuda." },
+    { en: "Let's talk to the manager about it.", es: "Hablemos con el gerente sobre esto." },
+    { en: "Maybe you should see a doctor.", es: "Tal vez deberias ver a un medico." },
+  ]},
+  { categoria: "Pedir aclaracion", frases: [
+    { en: "What do you mean by that?", es: "Que quieres decir con eso?" },
+    { en: "Could you explain that again, please?", es: "Podrias explicar eso de nuevo, por favor?" },
+    { en: "Sorry, I didn't catch that.", es: "Perdon, no entendi eso." },
+    { en: "Could you repeat the question?", es: "Podrias repetir la pregunta?" },
+    { en: "I'm not sure I understand.", es: "No estoy seguro de entender." },
+  ]},
+  { categoria: "Rutinas y frecuencia", frases: [
+    { en: "I usually wake up at seven.", es: "Normalmente me despierto a las siete." },
+    { en: "I hardly ever eat fast food.", es: "Casi nunca como comida rapida." },
+    { en: "I go to the gym twice a week.", es: "Voy al gimnasio dos veces por semana." },
+    { en: "I rarely watch TV during the week.", es: "Rara vez miro television entre semana." },
+    { en: "I always check my email before breakfast.", es: "Siempre reviso mi correo antes de desayunar." },
+  ]},
+  { categoria: "Gustos y preferencias", frases: [
+    { en: "I'm really into hiking these days.", es: "Ultimamente me encanta hacer caminatas." },
+    { en: "I can't stand waiting in long lines.", es: "No soporto esperar en filas largas." },
+    { en: "I'd rather stay home than go out tonight.", es: "Prefiero quedarme en casa antes que salir esta noche." },
+    { en: "I'd prefer tea to coffee.", es: "Prefiero el te al cafe." },
+    { en: "I'm not really a fan of spicy food.", es: "La verdad no me gusta mucho la comida picante." },
+  ]},
+  { categoria: "Comparar", frases: [
+    { en: "This phone is more expensive than that one.", es: "Este telefono es mas caro que ese." },
+    { en: "My new job is less stressful than my old one.", es: "Mi nuevo trabajo es menos estresante que el anterior." },
+    { en: "This is the best restaurant in town.", es: "Este es el mejor restaurante de la ciudad." },
+    { en: "Her English is as good as mine.", es: "Su ingles es tan bueno como el mio." },
+    { en: "Traveling by train is more comfortable than by bus.", es: "Viajar en tren es mas comodo que en colectivo." },
+  ]},
+  { categoria: "Dar consejos", frases: [
+    { en: "You should talk to your boss about it.", es: "Deberias hablar con tu jefe sobre eso." },
+    { en: "If I were you, I'd see a doctor.", es: "Si yo fuera tu, iria al medico." },
+    { en: "Why don't you take a break?", es: "Por que no te tomas un descanso?" },
+    { en: "You'd better call them before it's too late.", es: "Mas te vale llamarlos antes de que sea tarde." },
+    { en: "I think you ought to apologize.", es: "Creo que deberias disculparte." },
+  ]},
+  { categoria: "Certeza e incertidumbre", frases: [
+    { en: "I'm sure she'll call back later.", es: "Estoy seguro de que ella llamara mas tarde." },
+    { en: "I'm not sure if the store is open today.", es: "No estoy seguro de si la tienda esta abierta hoy." },
+    { en: "It's possible that the flight will be delayed.", es: "Es posible que el vuelo se retrase." },
+    { en: "I doubt that he finished the report already.", es: "Dudo que haya terminado el informe ya." },
+    { en: "I have no idea what happened.", es: "No tengo idea de lo que paso." },
+  ]},
+  { categoria: "Conectores (linking words)", frases: [
+    { en: "I was tired; however, I kept working.", es: "Estaba cansado; sin embargo, segui trabajando." },
+    { en: "Although it was raining, we went for a walk.", es: "Aunque estaba lloviendo, salimos a caminar." },
+    { en: "I missed the bus, so I was late for work.", es: "Perdi el colectivo, asi que llegue tarde al trabajo." },
+    { en: "I like her because she's honest.", es: "Me cae bien porque es honesta." },
+    { en: "On the other hand, working from home has some disadvantages too.", es: "Por otro lado, trabajar desde casa tambien tiene desventajas." },
+  ]},
+  { categoria: "Small talk (charla social)", frases: [
+    { en: "How's it going?", es: "Como andas?" },
+    { en: "Long time no see!", es: "Cuanto tiempo sin verte!" },
+    { en: "Thanks a lot, I really appreciate it.", es: "Muchas gracias, lo aprecio de verdad." },
+    { en: "I'm sorry to hear that.", es: "Lamento escuchar eso." },
+    { en: "Take care, see you soon!", es: "Cuidate, nos vemos pronto!" },
+  ]},
+];
