@@ -95,4 +95,18 @@ const VOCABULARIO_C1 = [
     { en: "to bridge the gap", es: "acortar/cerrar la brecha" },
     { en: "to strike a balance", es: "encontrar un equilibrio" },
   ]},
+  { categoria: "Verbos de registro profesional", palabras: [
+    { en: "to streamline a process", es: "optimizar/simplificar un proceso" },
+    { en: "to spearhead a project", es: "liderar/encabezar un proyecto" },
+    { en: "to allocate resources", es: "asignar recursos" },
+    { en: "to outsource a task", es: "tercerizar una tarea" },
+    { en: "to comply with regulations", es: "cumplir con las normativas" },
+  ]},
+  { categoria: "Adjetivos de matiz preciso", palabras: [
+    { en: "ambiguous", es: "ambiguo" },
+    { en: "plausible", es: "plausible/verosimil" },
+    { en: "comprehensive", es: "exhaustivo/integral" },
+    { en: "redundant", es: "redundante/innecesario" },
+    { en: "viable", es: "viable" },
+  ]},
 ];

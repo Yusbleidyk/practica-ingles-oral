@@ -102,4 +102,11 @@ const VOCABULARIO_C2 = [
     { en: "admittedly", es: "hay que admitir que" },
     { en: "invariably", es: "invariablemente / siempre sin excepcion" },
   ]},
+  { categoria: "Expresiones idiomaticas de registro alto", palabras: [
+    { en: "to be a far cry from something", es: "estar muy lejos de ser algo" },
+    { en: "to leave no stone unturned", es: "no dejar nada sin revisar / agotar todos los recursos" },
+    { en: "to be the exception rather than the rule", es: "ser la excepcion y no la regla" },
+    { en: "to take something at face value", es: "tomar algo tal como se presenta, sin cuestionarlo" },
+    { en: "to be par for the course", es: "ser lo esperable/normal en esas circunstancias" },
+  ]},
 ];
