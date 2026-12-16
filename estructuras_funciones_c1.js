@@ -23,4 +23,22 @@ const FUNCIONES_C1 = [
     { en: "Taking everything into account, this seems like the best option.", es: "Teniendo todo en cuenta, esta parece ser la mejor opcion." },
     { en: "On balance, the advantages outweigh the disadvantages.", es: "En general, las ventajas superan a las desventajas." },
   ]},
+  { categoria: "Debatir con cortesia", frases: [
+    { en: "I take your point, but I'd like to add something.", es: "Entiendo tu punto, pero me gustaria agregar algo." },
+    { en: "That raises an interesting question about priorities.", es: "Eso plantea una pregunta interesante sobre las prioridades." },
+    { en: "Let's not lose sight of the bigger picture here.", es: "No perdamos de vista el panorama general aca." },
+    { en: "I see it slightly differently, if I may.", es: "Yo lo veo un poco distinto, si se me permite." },
+  ]},
+  { categoria: "Certeza y duda matizada", frases: [
+    { en: "I'm fairly confident that this will work.", es: "Estoy bastante seguro de que esto va a funcionar." },
+    { en: "There's a reasonable chance this could go wrong.", es: "Hay una posibilidad razonable de que esto salga mal." },
+    { en: "I wouldn't rule out the possibility that we're missing something.", es: "No descartaria la posibilidad de que se nos este escapando algo." },
+    { en: "It's hard to say for certain at this point.", es: "Es dificil decirlo con certeza en este punto." },
+  ]},
+  { categoria: "Manejar una reunion", frases: [
+    { en: "Let's move on to the next point.", es: "Pasemos al siguiente punto." },
+    { en: "I'll circle back to that in a moment.", es: "Voy a retomar eso en un momento." },
+    { en: "Does anyone have any questions before we wrap up?", es: "Alguien tiene preguntas antes de que terminemos?" },
+    { en: "Let's park that topic for now and come back to it later.", es: "Dejemos ese tema por ahora y volvamos mas tarde." },
+  ]},
 ];

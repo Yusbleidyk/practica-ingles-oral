@@ -24,4 +24,16 @@ const FUNCIONES_C2 = [
     { en: "With the greatest respect, I think that's a mistake.", es: "Con el mayor de los respetos, creo que eso es un error." },
     { en: "No offense intended, but the numbers don't add up.", es: "Sin animo de ofender, pero los numeros no cierran." },
   ]},
+  { categoria: "Narrar con fluidez nativa", frases: [
+    { en: "As luck would have it, the shop was closed that day.", es: "Quiso la casualidad que el local estuviera cerrado ese dia." },
+    { en: "Little did I know that the meeting had already been cancelled.", es: "Poco sabia yo que la reunion ya habia sido cancelada." },
+    { en: "Before I knew it, three hours had gone by.", es: "Antes de darme cuenta, habian pasado tres horas." },
+    { en: "As it turned out, the whole thing was a misunderstanding.", es: "Como resulto, todo fue un malentendido." },
+  ]},
+  { categoria: "Dar feedback dificil con tacto", frases: [
+    { en: "I think there's room for improvement here.", es: "Creo que hay margen de mejora aca." },
+    { en: "Perhaps it's worth revisiting this approach.", es: "Tal vez valga la pena reconsiderar este enfoque." },
+    { en: "I'd be curious to hear your thinking behind this.", es: "Me interesaria saber tu razonamiento detras de esto." },
+    { en: "This is solid overall, though a couple of things stand out to me.", es: "Esto esta solido en general, aunque un par de cosas me llaman la atencion." },
+  ]},
 ];

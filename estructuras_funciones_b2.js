@@ -32,4 +32,28 @@ const FUNCIONES_B2 = [
     { en: "A good example of this is what happened at work yesterday.", es: "Un buen ejemplo de esto es lo que paso ayer en el trabajo." },
     { en: "Take, for example, the way prices have gone up recently.", es: "Toma, por ejemplo, como subieron los precios ultimamente." },
   ]},
+  { categoria: "Quejarse formalmente", frases: [
+    { en: "I'd like to make a complaint about the service.", es: "Quisiera hacer un reclamo sobre el servicio." },
+    { en: "This isn't the first time this has happened.", es: "No es la primera vez que pasa esto." },
+    { en: "I expect a refund for this.", es: "Espero un reembolso por esto." },
+    { en: "I'm not satisfied with how this was handled.", es: "No estoy satisfecho con como se manejo esto." },
+  ]},
+  { categoria: "Negociar", frases: [
+    { en: "Would you be willing to meet me halfway?", es: "Estarias dispuesto a llegar a un punto medio?" },
+    { en: "Is there any room for negotiation on the price?", es: "Hay margen para negociar el precio?" },
+    { en: "What if we compromised on the delivery date instead?", es: "Que tal si llegamos a un acuerdo con la fecha de entrega en cambio?" },
+    { en: "I can offer a discount if you order more.", es: "Puedo ofrecer un descuento si pedis mas." },
+  ]},
+  { categoria: "Expresar sorpresa", frases: [
+    { en: "I wasn't expecting that at all.", es: "No me esperaba eso para nada." },
+    { en: "That really caught me off guard.", es: "Eso realmente me tomo por sorpresa." },
+    { en: "To be honest, I'm quite surprised.", es: "Para ser honesto, estoy bastante sorprendido." },
+    { en: "I can't believe that actually happened.", es: "No puedo creer que eso realmente paso." },
+  ]},
+  { categoria: "Dar instrucciones", frases: [
+    { en: "First, make sure the device is turned off.", es: "Primero, asegurate de que el dispositivo este apagado." },
+    { en: "Once that's done, go ahead and restart it.", es: "Una vez hecho eso, reiniciarlo." },
+    { en: "Keep in mind that this might take a while.", es: "Ten en cuenta que esto puede tardar un rato." },
+    { en: "Make sure you save your work before closing the app.", es: "Asegurate de guardar tu trabajo antes de cerrar la aplicacion." },
+  ]},
 ];
