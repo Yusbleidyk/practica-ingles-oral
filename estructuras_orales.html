@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Practica de Pronunciacion e Ingles Hablado (B1 / B2 / C1)</title>
+<title>Practica de Pronunciacion e Ingles Hablado (A1 a C2)</title>
 <style>
   :root {
     --rojo: #8a1a1a;
@@ -116,8 +116,8 @@
 
 <h1>Practica de Pronunciacion e Ingles Hablado</h1>
 <p class="intro">
-Elegí tu nivel con las pestañas de abajo (B1, B2, C1 o C2) y andá avanzando a medida que te sientas
-cómodo. Cada tarjeta tiene un boton <b>Escuchar</b> (voz normal) y uno <b>Lento</b> (voz mas lenta,
+Elegí tu nivel con las pestañas de abajo (A1, A2, B1, B2, C1 o C2) y andá avanzando a medida que te sientas
+cómodo. Si recién arrancás, empezá por A1 (nivel cero) y ve subiendo de a un nivel por vez. Cada tarjeta tiene un boton <b>Escuchar</b> (voz normal) y uno <b>Lento</b> (voz mas lenta,
 buena para repetir la pronunciacion). Cada nivel trae <b>estructuras gramaticales</b> con oraciones
 de la vida diaria, una seccion de <b>Vocabulario por tema</b> y otra de <b>Frases y expresiones
 comunes</b> (opinar, acuerdo/desacuerdo, sugerencias, comparar, etc). Al final, el <b>modo
@@ -170,6 +170,10 @@ la app te dice si esta bien y te muestra/lee la respuesta correcta.
   <div class="nota" id="mic-estado"></div>
 </div>
 
+<script src="estructuras_data_a1.js"></script>
+<script src="estructuras_funciones_a1.js"></script>
+<script src="estructuras_data_a2.js"></script>
+<script src="estructuras_funciones_a2.js"></script>
 <script src="estructuras_data.js"></script>
 <script src="estructuras_funciones.js"></script>
 <script src="estructuras_data_b2.js"></script>
@@ -492,6 +496,8 @@ document.getElementById("btn-verificar").onclick = verificarRespuesta;
 
 // ---------- Niveles (B1 / B2 / C1) y pestanas ----------
 const NIVELES = [
+  { id: "a1", nombre: "A1", temas: TEMAS_A1, vocabulario: VOCABULARIO_A1, funciones: FUNCIONES_A1 },
+  { id: "a2", nombre: "A2", temas: TEMAS_A2, vocabulario: VOCABULARIO_A2, funciones: FUNCIONES_A2 },
   { id: "b1", nombre: "B1", temas: TEMAS, vocabulario: VOCABULARIO, funciones: FUNCIONES_B1 },
   { id: "b2", nombre: "B2", temas: TEMAS_B2, vocabulario: VOCABULARIO_B2, funciones: FUNCIONES_B2 },
   { id: "c1", nombre: "C1", temas: TEMAS_C1, vocabulario: VOCABULARIO_C1, funciones: FUNCIONES_C1 },
@@ -528,7 +534,7 @@ function cargarNivel(idNivel) {
 }
 
 construirPestanas();
-cargarNivel("b1");
+cargarNivel("a1");
 </script>
 
 </body>
