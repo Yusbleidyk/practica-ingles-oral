@@ -201,10 +201,31 @@ function cargarVoces() {
     opt.textContent = `${v.name} (${v.lang})`;
     sel.appendChild(opt);
   });
-  // Preferir una voz US si existe
-  const idxUS = vocesDisponibles.findIndex(v => v.lang.toLowerCase() === "en-us");
-  if (idxUS >= 0) sel.value = idxUS;
+  // Preferir una voz americana por defecto. En celulares (sobre todo
+  // Android) el idioma de la voz a veces viene como "en_US" (con guion
+  // bajo) en vez de "en-US", o el nombre del motor no deja claro el pais,
+  // asi que probamos varias formas de reconocer "US" antes de rendirnos.
+  const idxUS = elegirIndiceVozAmericana(vocesDisponibles);
+  if (idxUS >= 0) {
+    sel.value = idxUS;
+    sel.selectedIndex = idxUS;
+  }
   estado.textContent = `${vocesDisponibles.length} voz(es) en ingles disponibles.`;
+}
+
+function elegirIndiceVozAmericana(voces) {
+  const normalizarIdioma = (lang) => lang.toLowerCase().replace("_", "-");
+
+  // 1) Coincidencia exacta de idioma: en-US
+  let idx = voces.findIndex(v => normalizarIdioma(v.lang) === "en-us");
+  if (idx >= 0) return idx;
+
+  // 2) El nombre de la voz menciona Estados Unidos / American
+  idx = voces.findIndex(v => /united states|american|\bus\b/i.test(v.name));
+  if (idx >= 0) return idx;
+
+  // 3) Ninguna pista de US: no forzamos nada, se usa la primera de la lista.
+  return -1;
 }
 
 speechSynthesis.onvoiceschanged = cargarVoces;
