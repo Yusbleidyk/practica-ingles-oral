@@ -247,12 +247,30 @@ cargarVoces();
 
 function hablar(texto, velocidad) {
   speechSynthesis.cancel(); // corta cualquier lectura previa
+  // Bug conocido de Chrome/Edge en PC: el motor de voz a veces queda
+  // "pausado" despues de un rato sin uso y deja de sonar sin avisar nada.
+  // Forzar resume() antes de cada lectura evita ese silencio fantasma.
+  speechSynthesis.resume();
+
   const utter = new SpeechSynthesisUtterance(texto);
   const sel = document.getElementById("sel-voz");
   const voz = vocesDisponibles[sel.value];
   if (voz) utter.voice = voz;
   utter.lang = voz ? voz.lang : "en-US";
   utter.rate = velocidad;
+
+  // Si el audio falla (ej: la voz elegida necesita internet para generarse
+  // -tipo "Google US English"- y estas conectado a una VPN corporativa que
+  // bloquea esa conexion), por lo menos avisamos en vez de quedar en silencio.
+  utter.onerror = (evento) => {
+    const estado = document.getElementById("voz-estado");
+    estado.textContent =
+      `No se pudo reproducir el audio (error: ${evento.error}). Si estas en una ` +
+      `red corporativa/VPN, puede estar bloqueando la voz elegida (varias voces ` +
+      `necesitan internet). Proba con otra voz del listado, o desde una red ` +
+      `sin VPN (casa, datos moviles).`;
+  };
+
   speechSynthesis.speak(utter);
 }
 
